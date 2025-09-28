@@ -1,0 +1,13 @@
+{
+    "name": "Inventory",
+    "alias": "inventory",
+    "description": "Track product stock levels and receive alerts when inventory is low.",
+    "icon": "📦",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Inventory\\Providers\\InventoryServiceProvider"
+    ],
+    "files": [],
+    "installable": true
+}

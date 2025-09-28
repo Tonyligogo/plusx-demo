@@ -1,0 +1,12 @@
+{
+    "Products": true,
+    "Product": true,
+    "Sales": true,
+    "Accounts": true,
+    "Core": true,
+    "Inventory": true,
+    "Journals": true,
+    "Marketplace": true,
+    "Payments": true,
+    "Items": true
+}

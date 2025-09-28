@@ -1,0 +1,11 @@
+{
+    "name": "LigogoPlugin",
+    "alias": "ligogoplugin",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\LigogoPlugin\\Providers\\LigogoPluginServiceProvider"
+    ],
+    "files": []
+}
